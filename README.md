@@ -36,7 +36,7 @@ Total: **18,396** lines of code across **158** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,717 · **Forks**: 460 · **Open issues**: 223 · **Contributors**: 23
+- **Stars**: 3,717 · **Forks**: 461 · **Open issues**: 223 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **18,396** lines of code across **158** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 0 | 0 | 0 | 1 | 7 |
-| last60d | 2026-09-29 | 6 | 0 | 0 | 1 | 1 | 21 |
-| 90d | 2026-08-30 | 7 | 0 | 0 | 1 | 1 | 24 |
-| last180d | 2026-06-01 | 8 | 0 | 0 | 1 | 1 | 30 |
-| 360d | 2025-12-03 | 13 | 0 | 0 | 2 | 1 | 42 |
-| last720d | 2024-12-08 | 28 | 2 | 0 | 3 | 1 | 113 |
+| 30d | 2026-10-30 | 3 | 0 | 0 | 0 | 1 | 5 |
+| last60d | 2026-09-30 | 6 | 0 | 0 | 1 | 1 | 21 |
+| 90d | 2026-08-31 | 7 | 0 | 0 | 1 | 1 | 21 |
+| last180d | 2026-06-02 | 8 | 0 | 0 | 1 | 1 | 30 |
+| 360d | 2025-12-04 | 13 | 0 | 0 | 2 | 1 | 42 |
+| last720d | 2024-12-09 | 28 | 2 | 0 | 3 | 1 | 113 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for llm-workflow-engine lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:48:02Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:09:50Z._
