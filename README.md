@@ -46,12 +46,12 @@ Total: **18,396** lines of code across **158** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 0 | 1 | 0 | 1 | 5 |
-| last60d | 2026-10-08 | 6 | 0 | 1 | 1 | 1 | 11 |
-| 90d | 2026-09-08 | 6 | 0 | 1 | 1 | 1 | 21 |
-| last180d | 2026-06-10 | 8 | 0 | 1 | 1 | 1 | 30 |
-| 360d | 2025-12-12 | 12 | 0 | 1 | 2 | 1 | 40 |
-| last720d | 2024-12-17 | 28 | 2 | 1 | 3 | 1 | 113 |
+| 30d | 2026-11-08 | 2 | 0 | 1 | 0 | 1 | 5 |
+| last60d | 2026-10-09 | 6 | 0 | 1 | 1 | 1 | 11 |
+| 90d | 2026-09-09 | 6 | 0 | 1 | 1 | 1 | 21 |
+| last180d | 2026-06-11 | 8 | 0 | 1 | 1 | 1 | 30 |
+| 360d | 2025-12-13 | 12 | 0 | 1 | 2 | 1 | 40 |
+| last720d | 2024-12-18 | 28 | 2 | 1 | 3 | 1 | 113 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for llm-workflow-engine lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:26:30Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:41:24Z._
