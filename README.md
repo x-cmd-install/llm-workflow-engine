@@ -14,11 +14,11 @@ x install llm-workflow-engine
 
 ## Code insight
 
-Total: **18,396** lines of code across **158** files in the top 5 languages.
+Total: **18,399** lines of code across **158** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 15,784 | 331 | 1,851 | 97 |
+| Python | 15,787 | 331 | 1,851 | 97 |
 | ReStructuredText | 1,494 | 0 | 657 | 29 |
 | Yaml | 842 | 247 | 137 | 28 |
 | Toml | 91 | 0 | 9 | 1 |
@@ -31,27 +31,27 @@ Total: **18,396** lines of code across **158** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.23.6`
-- **Last commit**: 2026-11-23
+- **Latest**: `v0.23.7`
+- **Last commit**: 2026-12-11
 
 ## Popularity
 
-- **Stars**: 3,715 · **Forks**: 460 · **Open issues**: 223 · **Contributors**: 23
+- **Stars**: 3,714 · **Forks**: 460 · **Open issues**: 223 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 122 · **Merged PRs**: 65 · **Open PRs**: 1 · **Closed issues**: 219 · **Open issues**: 4 · **Commits**: 1476
+- **Releases**: 123 · **Merged PRs**: 65 · **Open PRs**: 1 · **Closed issues**: 219 · **Open issues**: 4 · **Commits**: 1478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 0 | 1 | 0 | 1 | 5 |
-| last60d | 2026-10-12 | 6 | 0 | 1 | 1 | 1 | 11 |
-| 90d | 2026-09-12 | 6 | 0 | 1 | 1 | 1 | 21 |
-| last180d | 2026-06-14 | 8 | 0 | 1 | 1 | 1 | 30 |
-| 360d | 2025-12-16 | 12 | 0 | 1 | 2 | 1 | 40 |
-| last720d | 2024-12-21 | 27 | 2 | 1 | 3 | 1 | 111 |
+| 30d | 2026-11-12 | 3 | 0 | 1 | 0 | 1 | 7 |
+| last60d | 2026-10-13 | 7 | 0 | 1 | 1 | 1 | 13 |
+| 90d | 2026-09-13 | 7 | 0 | 1 | 1 | 1 | 23 |
+| last180d | 2026-06-15 | 9 | 0 | 1 | 1 | 1 | 32 |
+| 360d | 2025-12-17 | 13 | 0 | 1 | 2 | 1 | 42 |
+| last720d | 2024-12-22 | 28 | 2 | 1 | 3 | 1 | 113 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for llm-workflow-engine lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:17:50Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:38:02Z._
